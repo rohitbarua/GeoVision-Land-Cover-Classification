@@ -4,7 +4,7 @@
 
 The application is deployed using **Streamlit Community Cloud**, allowing users to upload an image and receive predictions with confidence scores.
 
-🔗 **Live Demo:** https://geovision-land-cover-classification-cggned99xjm3cshp2vfck.streamlit.app/
+🔗 **Live Demo:** https://geovision-land-cover-classification-cggned99xjm3cshp2rvfck.streamlit.app/
 
 ---
 
